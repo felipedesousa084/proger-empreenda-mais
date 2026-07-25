@@ -1,0 +1,6 @@
+{
+  "name": "PROGER Empreenda+",
+  "description": "Plataforma oficial de apoio a crédito e capacitação empreendedora do MTE com padrão GOV.BR",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
