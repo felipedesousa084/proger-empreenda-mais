@@ -14,7 +14,8 @@ import {
   HelpCircle,
   Sparkles,
   CheckCircle2,
-  ChevronDown
+  ChevronDown,
+  HeartHandshake
 } from 'lucide-react';
 
 interface HeaderGovProps {
@@ -200,8 +201,8 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
                 </>
               ) : userRole === 'entrepreneur' ? (
                 <>
-                  <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span className="truncate max-w-[120px] sm:max-w-[160px]">{userName} (PJ)</span>
+                  <ShieldCheck className="w-4 h-4 text-emerald-700" />
+                  <span>{userName} (PJ)</span>
                   <ChevronDown className="w-3.5 h-3.5 text-gray-500" />
                 </>
               ) : (
@@ -274,6 +275,18 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
               <span>Formalização (MEI / Rural)</span>
             </button>
 
+            <button
+              onClick={() => handleNavClick('inspiring-cases')}
+              className={`px-3 py-2 rounded-t-md transition flex items-center space-x-1.5 ${
+                activeTab === 'inspiring-cases'
+                  ? 'bg-white text-[#1351b4] font-bold shadow-inner border-t-2 border-yellow-400'
+                  : 'hover:bg-blue-800/80 text-blue-50'
+              }`}
+            >
+              <HeartHandshake className="w-3.5 h-3.5 text-yellow-300" />
+              <span>Casos que Inspiram</span>
+            </button>
+
             {userRole === 'entrepreneur' && (
               <>
                 <button
@@ -308,7 +321,7 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
                   : 'hover:bg-blue-800/80 text-blue-50'
               }`}
             >
-              <span>Sugerir Linha ao MTE</span>
+              <span>Sugerir Nova Linha de Crédito</span>
             </button>
 
             {userRole === 'mte_manager' && (
@@ -374,6 +387,13 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
               className={`text-left px-3 py-2 rounded ${activeTab === 'formalization' ? 'bg-white text-blue-900 font-bold' : 'hover:bg-blue-800'}`}
             >
               Formalização e Abertura de MEI
+            </button>
+            <button
+              onClick={() => handleNavClick('inspiring-cases')}
+              className={`text-left px-3 py-2 rounded flex items-center space-x-2 ${activeTab === 'inspiring-cases' ? 'bg-white text-blue-900 font-bold' : 'hover:bg-blue-800'}`}
+            >
+              <HeartHandshake className="w-4 h-4 text-yellow-300" />
+              <span>Casos que Inspiram</span>
             </button>
             {userRole === 'entrepreneur' && (
               <>

@@ -14,7 +14,8 @@ import {
   CheckCircle2,
   ExternalLink,
   ChevronRight,
-  DollarSign
+  DollarSign,
+  HeartHandshake
 } from 'lucide-react';
 
 interface LandingPageProps {
@@ -112,7 +113,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               </div>
 
               <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-[#1351b4] transition">
-                1. Quiz de Sugestão de Linhas de Crédito
+                Quiz de Sugestão de Linhas de Crédito
               </h3>
 
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -137,7 +138,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               </div>
 
               <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-purple-800 transition">
-                2. Trilhas de Capacitação & Cursos
+                Trilhas de Capacitação & Cursos
               </h3>
 
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -162,7 +163,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               </div>
 
               <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-amber-800 transition">
-                3. Sugerir Novas Linhas de Crédito ao MTE
+                Sugerir Novas Linhas de Crédito ao MTE
               </h3>
 
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -187,7 +188,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               </div>
 
               <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-emerald-700 transition">
-                4. Solicitação & Acompanhamento de Crédito
+                Solicitação & Acompanhamento de Crédito
               </h3>
 
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -212,7 +213,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               </div>
 
               <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-[#071d41] transition">
-                5. Histórico de Contratos & Extratos
+                Histórico de Contratos & Extratos
               </h3>
 
               <p className="text-xs text-gray-600 leading-relaxed">
@@ -250,6 +251,31 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
               className="w-full bg-gray-50 hover:bg-[#1351b4] hover:text-white text-[#1351b4] font-bold text-xs py-2.5 rounded-lg border border-blue-200 transition flex items-center justify-center space-x-1.5"
             >
               <span>Ver Tutorial MEI / CAF</span>
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+
+          {/* Card 7: Casos que Inspiram */}
+          <div className="bg-white rounded-xl p-6 shadow-md border-2 border-yellow-200 hover:border-yellow-500 transition space-y-4 flex flex-col justify-between group">
+            <div className="space-y-3">
+              <div className="w-12 h-12 bg-yellow-100 text-yellow-800 rounded-xl flex items-center justify-center font-black text-2xl group-hover:bg-yellow-500 group-hover:text-blue-950 transition">
+                <HeartHandshake className="w-6 h-6" />
+              </div>
+
+              <h3 className="text-lg font-extrabold text-gray-900 group-hover:text-yellow-700 transition">
+                Casos que Inspiram
+              </h3>
+
+              <p className="text-xs text-gray-600 leading-relaxed">
+                Conheça histórias de sucesso de empreendedores que se formalizaram, fizeram cursos no PROGER e impulsionaram seus negócios com crédito do FAT.
+              </p>
+            </div>
+
+            <button
+              onClick={() => onNavigate('inspiring-cases')}
+              className="w-full bg-gray-50 hover:bg-yellow-500 hover:text-blue-950 text-yellow-900 font-bold text-xs py-2.5 rounded-lg border border-yellow-300 transition flex items-center justify-center space-x-1.5"
+            >
+              <span>Ver Histórias & Depoimentos</span>
               <ChevronRight className="w-4 h-4" />
             </button>
           </div>

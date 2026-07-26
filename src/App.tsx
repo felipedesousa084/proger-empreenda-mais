@@ -16,11 +16,12 @@ import { CreditApplicationForm } from './components/CreditApplicationForm';
 import { ContractHistory } from './components/ContractHistory';
 import { NewLineSuggestionForm } from './components/NewLineSuggestionForm';
 import { MTEManagerBIDashboard } from './components/MTEManagerBIDashboard';
+import { InspiringCases } from './components/InspiringCases';
 
 export default function App() {
   // Global User Role & Profile State
   const [userRole, setUserRole] = useState<UserRole>('visitor');
-  const [userName, setUserName] = useState<string>('Silva & Santos Modas MEI');
+  const [userName, setUserName] = useState<string>('S&S Moda');
   const [userPoints, setUserPoints] = useState<number>(350);
 
   // Navigation State
@@ -83,6 +84,16 @@ export default function App() {
 
         {activeTab === 'formalization' && (
           <FormalizationTutorials onNavigate={handleNavigate} />
+        )}
+
+        {activeTab === 'inspiring-cases' && (
+          <InspiringCases
+            userRole={userRole}
+            onOpenAuthModal={() => {
+              setUserRole('entrepreneur');
+              alert('Autenticado com sucesso com seu perfil Gov.br! Agora você pode cadastrar sua história de sucesso.');
+            }}
+          />
         )}
 
         {activeTab === 'trails' && (

@@ -125,3 +125,25 @@ export interface ManagerBIFilters {
   dateRange: string;
   sector: string;
 }
+
+export interface SuccessStory {
+  id: string;
+  entrepreneurName: string;
+  businessName: string;
+  enterpriseType: string; // MEI, ME, Pequeno Produtor Rural, Cooperativa, Jovem Empreendedor, Mulher Empreendedora, etc.
+  sector: EconomicSector;
+  region: string; // Norte, Nordeste, Centro-Oeste, Sudeste, Sul
+  state: string; // e.g., BA, SP, CE, PA, RS, GO, AM, MG, PE
+  city: string;
+  storyTitle: string;
+  summary: string;
+  fullStory: string;
+  formalizationImpact: string;
+  courseTaken: string;
+  creditLineUsed: string;
+  creditAmount: number;
+  jobsCreated: number;
+  growthPercentage: number;
+  quote: string;
+  createdAt: string;
+}
