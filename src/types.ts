@@ -147,3 +147,16 @@ export interface SuccessStory {
   quote: string;
   createdAt: string;
 }
+
+export interface ChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+  timestamp: string;
+  isAudioInput?: boolean;
+  generatedDocument?: {
+    title: string;
+    content: string;
+    type: string;
+  };
+}

@@ -280,6 +280,31 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
             </button>
           </div>
         </div>
+
+        {/* Banner Destaque: Consultor Virtual por Áudio e Texto */}
+        <div className="bg-gradient-to-r from-[#071d41] via-[#1351b4] to-[#071d41] rounded-2xl p-6 sm:p-8 text-white shadow-xl border-l-8 border-yellow-400 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="space-y-3 max-w-2xl">
+            <div className="inline-flex items-center space-x-2 bg-yellow-400 text-blue-950 font-black text-[11px] px-3 py-1 rounded-full uppercase tracking-wider">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>Inteligência Artificial Generativa MTE</span>
+            </div>
+
+            <h3 className="text-xl sm:text-2xl font-black">
+              Conheça o Consultor Virtual PROGER Empreenda+
+            </h3>
+
+            <p className="text-xs sm:text-sm text-blue-100 leading-relaxed">
+              Disponível 24h no canto inferior direito de qualquer página! Converse por <strong>áudio ou texto</strong> para tirar dúvidas sobre taxas do FAT, solicitar seu <strong>Plano de Negócios Simplificado</strong> ou gerar documentos formais exigidos pelos bancos parceiros (BB, Caixa, BASA e BNB).
+            </p>
+          </div>
+
+          <div className="shrink-0">
+            <div className="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 text-center space-y-2">
+              <span className="text-xs font-bold text-yellow-300 block">Atendimento por Áudio e Voz</span>
+              <p className="text-[11px] text-blue-200 max-w-[200px]">Clique no ícone no canto da tela para iniciar a conversa!</p>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* 3. BANCO DE DADOS FAT E RESULTADOS DE IMPACTO */}

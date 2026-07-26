@@ -17,6 +17,7 @@ import { ContractHistory } from './components/ContractHistory';
 import { NewLineSuggestionForm } from './components/NewLineSuggestionForm';
 import { MTEManagerBIDashboard } from './components/MTEManagerBIDashboard';
 import { InspiringCases } from './components/InspiringCases';
+import { VirtualConsultantWidget } from './components/VirtualConsultantWidget';
 
 export default function App() {
   // Global User Role & Profile State
@@ -133,6 +134,13 @@ export default function App() {
           <MTEManagerBIDashboard />
         )}
       </main>
+
+      {/* Consultor Virtual PROGER AI (Acessível de qualquer página) */}
+      <VirtualConsultantWidget
+        userRole={userRole}
+        userName={userName}
+        onNavigate={handleNavigate}
+      />
 
       {/* Footer Oficial do GOV.BR */}
       <FooterGov />

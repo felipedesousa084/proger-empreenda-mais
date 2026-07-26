@@ -15,7 +15,8 @@ import {
   Sparkles,
   CheckCircle2,
   ChevronDown,
-  HeartHandshake
+  HeartHandshake,
+  Bot
 } from 'lucide-react';
 
 interface HeaderGovProps {
@@ -201,7 +202,7 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
                 </>
               ) : userRole === 'entrepreneur' ? (
                 <>
-                  <ShieldCheck className="w-4 h-4 text-emerald-700" />
+                  <ShieldCheck className="w-4 h-4 text-emerald-600" />
                   <span>{userName} (PJ)</span>
                   <ChevronDown className="w-3.5 h-3.5 text-gray-500" />
                 </>
@@ -363,6 +364,20 @@ export const HeaderGov: React.FC<HeaderGovProps> = ({
             </button>
           </div>
           <div className="grid grid-cols-1 gap-1 font-medium text-sm">
+            <button
+              onClick={() => {
+                setMobileMenuOpen(false);
+                window.dispatchEvent(new CustomEvent('open-virtual-consultant'));
+              }}
+              className="text-left px-3 py-2.5 rounded-lg bg-yellow-400 text-blue-950 font-black flex items-center justify-between shadow-md my-1"
+            >
+              <div className="flex items-center space-x-2">
+                <Bot className="w-5 h-5 text-blue-950" />
+                <span>Consultor Virtual (Voz & Texto)</span>
+              </div>
+              <Sparkles className="w-4 h-4 text-blue-950" />
+            </button>
+
             <button
               onClick={() => handleNavClick('landing')}
               className={`text-left px-3 py-2 rounded ${activeTab === 'landing' ? 'bg-white text-blue-900 font-bold' : 'hover:bg-blue-800'}`}

@@ -272,7 +272,7 @@ export const mockApplications: CreditApplication[] = [
     requestedAmount: 45000,
     termMonths: 24,
     bankName: 'Banco do Brasil',
-    enterpriseName: 'S&S Moda',
+    enterpriseName: 'Silva & Santos Modas MEI',
     cnpjOrCpf: '38.192.834/0001-92',
     status: 'Em Análise Documental',
     currentStepIndex: 1,
