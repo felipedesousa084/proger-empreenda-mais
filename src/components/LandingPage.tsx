@@ -100,7 +100,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ userRole, onNavigate }
             O que você pode fazer no PROGER Empreenda+
           </h2>
           <p className="text-xs sm:text-sm text-gray-600">
-            Acesse as 5 funcionalidades principais especificadas pelo Ministério do Trabalho e Emprego:
+            Acesse as principais funcionalidades oferecidas pelo programa do Ministério do Trabalho e Emprego:
           </p>
         </div>
 
